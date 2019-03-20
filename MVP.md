@@ -1,1 +1,0 @@
-GreenHood, a Robinhood clone, is an online platform that allows an individual to invest in cryptocurrency without paying fees or commissions.
