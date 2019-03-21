@@ -12,7 +12,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-###Cryptocurrencies
+### Cryptocurrencies
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
