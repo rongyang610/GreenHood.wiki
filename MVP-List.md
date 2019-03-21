@@ -9,12 +9,11 @@ GreenHood, a Robinhood clone, is an online platform that allows an individual to
 
 ### 3. Dashboard & Portfolio (3/30/2019 2days)
 * User has a private dashboard that show's the User's portfolio, news, watchlist. (Also doesn't show portfolio if user currently doesn't have one.)
-* Portfolio shows the graph of all of the User's investments
 
 ### 4. Asset/Stock Detail (4/1/2019 2days)
 * Allows logged in user to view the details of the cryptocurrency
 * Allows user to purchase cryptocurrency and add to their portfolio
-* Allows user to view the value of the cryptocurrency in the length of 1Day, 1Week, 1Month, 3Month, 6Month, and 1Year
+* Graph value of the cryptocurrency in the length of 1Day, 1Week, 1Month, 3Month, 6Month, and 1Year
 * Allows user to add coin to watchlist
 * Show news
 
@@ -23,3 +22,11 @@ GreenHood, a Robinhood clone, is an online platform that allows an individual to
 
 ### 6. Asset/Stock Search (4/4/2019 1day)
 * User can search for what cryptocurrency to buy through text.
+
+### 7. Production README.MD(4/4/2019 1day)
+* Has a README.MD that describes GreenHood and production.
+
+###BONUS
+
+### 1. Dashboard should change if user has investments or not
+* Portfolio shows the graph of all of the User's investments
