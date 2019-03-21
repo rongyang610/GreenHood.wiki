@@ -33,11 +33,23 @@
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| watchlist_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* user_id references Users
+* index on user_id 
+
+### Trade History
+| Column Name | Data Type | Details |
+| :---        | :---     | :--- |
+| id          | integer | not null, primary key |
+| user_id | integer | not null, indexed, foreign key |
+| crypto_id | integer | not null, indexed, foreign key |
 | buy_price | float | not null |
 | sell_price | float | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* user_id references Users
+* index on user_id 
 
 ## Bonus
 ### Stocks
