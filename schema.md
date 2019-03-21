@@ -39,7 +39,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-Bonus
+## Bonus
 ### Stocks
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
