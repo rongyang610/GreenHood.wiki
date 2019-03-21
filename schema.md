@@ -1,6 +1,6 @@
 ### User
 | Column Name | Data Type | Details |
-| :---         | :---      | :--- |
+| :---:         | :---:      | :---: |
 | id          | integer | not null, primary key |
 | fname | string | not null |
 | lname | string | not null |
