@@ -8,3 +8,8 @@
 | session_token | string | not null, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
