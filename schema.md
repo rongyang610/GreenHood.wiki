@@ -1,4 +1,4 @@
-###User
+### User
 | Column Name | Data Type | Details |
 | id | integer | not null, primary key |
 | fname | string | not null |
