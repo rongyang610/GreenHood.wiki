@@ -28,7 +28,19 @@
 * watchlist_id references Watchlists
 * index on watchlist_id
 
-### Cryptocurrencies
+### Watchlist
+| Column Name | Data Type | Details |
+| :---        | :---     | :--- |
+| id          | integer | not null, primary key |
+| user_id | integer | not null, indexed, foreign key |
+| watchlist_id | integer | not null, indexed, foreign key |
+| buy_price | float | not null |
+| sell_price | float | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+Bonus
+### Stocks
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
@@ -36,5 +48,19 @@
 | watchlist_id | integer | not null, foreign key |
 | buy_price | float | not null |
 | sell_price | float | not null |
+| description | text | not null |
+| ceo | string | not null |
+| employees | integer | not null |
+| headquarters | string | not null |
+| founded | integer | not null |
+| market_cap | float | not null |
+| price_earnings_ratio | float | not null |
+| dividend_yield | float | not null |
+| average_volume | float | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* user_id references Users
+* index on user_id 
+* watchlist_id references Watchlists
+* index on watchlist_id
+
