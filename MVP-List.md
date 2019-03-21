@@ -32,4 +32,4 @@ GreenHood, a Robinhood clone, is an online platform that allows an individual to
 * Portfolio shows the graph of all of the User's investments
 
 ### 2. Add stocks
-* Allow user to buy stocks
+* Allow user to buy/sell stocks
