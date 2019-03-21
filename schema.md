@@ -17,16 +17,13 @@
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| watchlist_id | integer | not null, indexed, foreign key |
+| watchlist_id | integer | not null, indexed, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
-| buy_price | float | not null |
-| sell_price | float | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
-* index on user_id 
-* //why do we want to index foreign key?
+* index on user_id
 * watchlist_id references Watchlists
 * index on watchlist_id
 
@@ -60,11 +57,9 @@
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
-| watchlist_id | integer | not null, foreign key |
+| watchlist_id | integer | not null, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
-| buy_price | float | not null |
-| sell_price | float | not null |
 | description | text | not null |
 | ceo | string | not null |
 | employees | integer | not null |
