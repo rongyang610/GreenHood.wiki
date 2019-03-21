@@ -44,8 +44,8 @@
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
 | crypto_id | integer | not null, indexed, foreign key |
-| buy_price | float | not null |
-| sell_price | float | not null |
+| buy_price | float | can be null |
+| sell_price | float | can be null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
