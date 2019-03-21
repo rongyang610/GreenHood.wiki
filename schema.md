@@ -9,7 +9,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-| Left-aligned | Center-aligned | Right-aligned |
+| Column Name | Data Type | Details |
 | :---         | :---      | :--- |
 | git status  | git status     | git status    |
 | git diff     | git diff       | git diff      |
