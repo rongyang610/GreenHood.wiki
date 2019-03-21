@@ -18,6 +18,8 @@
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
 | watchlist_id | integer | not null, indexed, foreign key |
+| name | string | not null |
+| symbol | string | not null |
 | buy_price | float | not null |
 | sell_price | float | not null |
 | created_at | datetime | not null |
@@ -46,6 +48,7 @@
 | crypto_id | integer | not null, indexed, foreign key |
 | buy_price | float | can be null |
 | sell_price | float | can be null |
+| crypto_amount | float | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
@@ -58,6 +61,8 @@
 | id          | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | watchlist_id | integer | not null, foreign key |
+| name | string | not null |
+| symbol | string | not null |
 | buy_price | float | not null |
 | sell_price | float | not null |
 | description | text | not null |
