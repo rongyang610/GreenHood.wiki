@@ -12,7 +12,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### Cryptocurrencies
+### Cryptos
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
@@ -20,8 +20,8 @@
 | watchlist_id | integer | indexed, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
-| change | float | not null |
-| perc_change | float | not null |
+| change | string | not null |
+| perc_change | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
@@ -63,8 +63,8 @@
 | watchlist_id | integer | foreign key, index, unique |
 | name | string | not null |
 | symbol | string | not null |
-| change | float | not null |
-| perc_change | float | not null |
+| change | string | not null |
+| perc_change | string | not null |
 | description | text | not null |
 | ceo | string | not null |
 | employees | integer | not null |
