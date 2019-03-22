@@ -1,6 +1,6 @@
 ## Sample State
 
-`
+```
 {
     entities:{
         cryptos: {
@@ -87,4 +87,4 @@
         crypto_sell_button: ["Insufficient amount of coins"]
     },
     session: { currentUserId: 2 }
-}`
+}```
