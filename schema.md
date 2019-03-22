@@ -20,12 +20,15 @@
 | watchlist_id | integer | not null, indexed, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
+| change | float | not null |
+| perc_change | float | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
 * index on user_id
 * watchlist_id references Watchlists
 * index on watchlist_id
+* watchlist_id is unique
 
 ### Watchlist
 | Column Name | Data Type | Details |
@@ -60,6 +63,8 @@
 | watchlist_id | integer | not null, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
+| change | float | not null |
+| perc_change | float | not null |
 | description | text | not null |
 | ceo | string | not null |
 | employees | integer | not null |
@@ -75,4 +80,5 @@
 * index on user_id 
 * watchlist_id references Watchlists
 * index on watchlist_id
+* watchlist_id is unique
 
