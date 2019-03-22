@@ -84,7 +84,8 @@
     errors: {
         login: ["Incorrect email or password"],
         crypto_buy_button: ["Insufficient funds"],
-        crypto_sell_button: ["Insufficient amount of coins"]
+        crypto_sell_button: ["Insufficient amount of coins"],
+        search_box: ["We were unable to find any results for your search."]
     },
     session: { currentUserId: 2 }
 }
