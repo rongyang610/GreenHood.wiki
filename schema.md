@@ -17,7 +17,7 @@
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| watchlist_id | integer | not null, indexed, foreign key, unique |
+| watchlist_id | integer | indexed, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
 | change | float | not null |
@@ -59,8 +59,8 @@
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
-| watchlist_id | integer | not null, foreign key, unique |
+| user_id | integer | not null, foreign key, index |
+| watchlist_id | integer | foreign key, index, unique |
 | name | string | not null |
 | symbol | string | not null |
 | change | float | not null |
