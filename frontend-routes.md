@@ -19,15 +19,14 @@
 * `/users/:userId
     * `ProfileComponent`
         * `Dashboard`
-        * `Nav bar`
-            * `Logo`
-            * `Search Bar`
-            * `Home`
-            * `Notifications`
-            * `Account`
-                * `Deposit`
-                * `Trade History`
-                * `Log Out`
+        * `Logo`
+        * `Search Bar`
+        * `Home`
+        * `Notifications`
+        * `Account`
+            * `Deposit`
+            * `Trade History`
+            * `Log Out`
         * `Watchlist`
             * `Cryptocurrency`
         * `Crypto`(lists of all the cryptos)
