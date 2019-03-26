@@ -43,7 +43,10 @@
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | crypto_id | integer | not null, indexed, foreign key, unique |
-| watch_list_id | integer | not null, indexed, foreign key, unique |
+| watchlist_id | integer | not null, indexed, foreign key, unique |
+* need this join table to make sure there is only a unique crypto for a unique watchlist
+* crypto_id references crypto
+* watchlist_id references watchlist
 * [:watchlist_id, :crypto_id], unique: true
 
 ### Trade History
