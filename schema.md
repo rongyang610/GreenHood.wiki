@@ -12,12 +12,11 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-### Cryptos
+### Crypto
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| watchlist_id | integer | indexed, foreign key, unique |
 | name | string | not null |
 | symbol | string | not null |
 | change | string | not null |
@@ -26,11 +25,8 @@
 | updated_at | datetime | not null |
 * user_id references Users
 * index on user_id
-* watchlist_id references Watchlists
-* index on watchlist_id
-* watchlist_id is unique
 
-### Watchlist
+### Watchlists
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
