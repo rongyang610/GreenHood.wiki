@@ -38,7 +38,7 @@
 * index on user_id 
 * user_id unique: true
 
-###CryptoWatch (Joins Table)
+### CryptoWatch (Joins Table)
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
