@@ -56,6 +56,16 @@
 * watchlist_id references watchlist
 * [:watchlist_id, :crypto_id], unique: true
 
+### History
+| Column Name | Data Type | Details |
+| :---        | :---     | :--- |
+| crypto_id | integer | not null, indexed, foreign key |
+| price | float | not null |
+| date | date | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* crypto_id references crypto
+
 ### Trade History
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
