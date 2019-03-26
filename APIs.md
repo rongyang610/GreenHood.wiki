@@ -1,9 +1,9 @@
-##APIS
-## Data points for graphs: 
+## APIS
+### Data points for graphs: 
 * https://min-api.cryptocompare.com/
 
-## Changing Charts API:
+### Changing Charts API:
 * http://recharts.org/en-US/
 
-## News Api:
+### News Api:
 * https://newsapi.org/s/google-news-api
