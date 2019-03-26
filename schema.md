@@ -5,6 +5,7 @@
 | fname | string | not null |
 | lname | string | not null |
 | email | string | not null, indexed, unique |
+| available | float | not null |
 | password_digest | string | not null |
 | session_token | string | not null, unique |
 | created_at | datetime | not null |
@@ -30,11 +31,20 @@
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
-| user_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
 * index on user_id 
+* user_id unique: true
+
+###CryptoWatch (Joins Table)
+| Column Name | Data Type | Details |
+| :---        | :---     | :--- |
+| id          | integer | not null, primary key |
+| crypto_id | integer | not null, indexed, foreign key, unique |
+| watch_list_id | integer | not null, indexed, foreign key, unique |
+* [:watchlist_id, :crypto_id], unique: true
 
 ### Trade History
 | Column Name | Data Type | Details |
