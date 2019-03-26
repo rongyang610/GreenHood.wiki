@@ -35,11 +35,15 @@
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key, unique |
+| crypto_id | integer | not null, indexed, foreign key, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * user_id references Users
 * index on user_id 
 * user_id unique: true
+* crypto_id references Cryptos
+* crypto_id is unique
+* stores all crypto_id for each watchlist
 
 ### CryptoWatch (Joins Table)
 | Column Name | Data Type | Details |
