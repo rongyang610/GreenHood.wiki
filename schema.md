@@ -2,7 +2,6 @@
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
-| watchlist_id | integer | not null, index, foreign key|
 | fname | string | not null |
 | lname | string | not null |
 | email | string | not null, indexed, unique |
@@ -15,8 +14,6 @@
 | updated_at | datetime | not null |
 * index on email, unique: true
 * index on session_token, unique: true
-* watchlist_id references the watchlist
-* index on watchlist_id (the user only has 1 watchlist_id, so need to do a has_one)
 
 ### Crypto
 | Column Name | Data Type | Details |
