@@ -19,7 +19,8 @@
                 price: 4.80,
                 change: "+$0.20"
                 perc_change: "+4.34%"
-            }
+            },
+            ...
         },
         watchlists: {
             1: {
@@ -37,6 +38,7 @@
                 user_id: 3,
                 crypto_id: []
             },
+            ...
         },
         trades: {
             1:{
@@ -62,7 +64,8 @@
                 buy_price_per_crypto: null,
                 sell_price_per_crypto: 4223.99,
                 crypto_amount: 0.88358007
-            }
+            },
+            ...
         },
         users: {
             1: {
@@ -94,7 +97,8 @@
                 username: badAtLeague,
                 portfolio_value: 10434.17,
                 buy_power: 9879.59
-            }
+            },
+            ...
         }
     },
     ui: {
