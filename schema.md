@@ -6,6 +6,7 @@
 | fname | string | not null |
 | lname | string | not null |
 | email | string | not null, indexed, unique |
+| username | string | not null, indexed, unique |
 | session_token | string | not null, unique |
 | password_digest | string | not null |
 | portfolio_value | float | not null |
