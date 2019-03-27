@@ -6,7 +6,6 @@
         cryptos: {
             1: {
                 id: 1,
-                watchlist_id:[1,2,3,4,5,7],
                 name: "Bitcoin",
                 symbol: "BTC",
                 price: 3976.94,
@@ -14,8 +13,7 @@
                 perc_change: "-1.12%"
             },
             2: {
-                id: 2,
-                watchlist_id:[2],            
+                id: 2,           
                 name: "Ethereum Classic",
                 symbol: "ETC",
                 price: 4.80,
@@ -26,15 +24,18 @@
         watchlists: {
             1: {
                 id: 1,
-                user_id: 1
+                user_id: 1,
+                crypto_id: [1,2,3]
             },
             2: {
                 id: 2,
-                user_id: 4
+                user_id: 2,
+                crypto_id: [1,3]
             }
             3: {
                 id: 3,
-                user_id: 3
+                user_id: 3,
+                crypto_id: []
             },
         },
         trades: {
