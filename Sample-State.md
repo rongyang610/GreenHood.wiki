@@ -66,15 +66,33 @@
         users: {
             1: {
                 id: 1,
+                watchlist_id: 1,
                 fname: "JJ",
                 lname: "Yang",
-                email: "jjisthebest@thebest.com"
+                email: "jjisthebest@thebest.com",
+                username: jj,
+                portfolio_value: 10000.12,
+                buy_power: 3600.56
             }
             2: {
                 id: 2,
+                watchlist_id: 2,
                 fname: "George",
                 lname: "Liu",
-                email: "georgeisntthebest@theworst.com"
+                email: "george@thebest.com"
+                username: geoDaBest,
+                portfolio_value: 10340.12,
+                buy_power: 2340.56
+            }
+            3: {
+                id: 3,
+                watchlist_id: 3,
+                fname: "Sam",
+                lname: "Ye",
+                email: "sam@thebest.com"
+                username: badAtLeague,
+                portfolio_value: 10434.17,
+                buy_power: 9879.59
             }
         }
     },
