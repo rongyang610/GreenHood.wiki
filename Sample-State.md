@@ -70,7 +70,6 @@
         users: {
             1: {
                 id: 1,
-                watchlist_id: 1,
                 fname: "JJ",
                 lname: "Yang",
                 email: "jjisthebest@thebest.com",
@@ -80,7 +79,6 @@
             }
             2: {
                 id: 2,
-                watchlist_id: 2,
                 fname: "George",
                 lname: "Liu",
                 email: "george@thebest.com"
@@ -90,7 +88,6 @@
             }
             3: {
                 id: 3,
-                watchlist_id: 3,
                 fname: "Sam",
                 lname: "Ye",
                 email: "sam@thebest.com"
