@@ -19,8 +19,8 @@
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
-| name | string | not null |
-| symbol | string | not null |
+| name | string | not null, unique |
+| symbol | string | not null, unique |
 | change | string | not null |
 | perc_change | string | not null |
 | created_at | datetime | not null |
