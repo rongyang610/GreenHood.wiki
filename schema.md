@@ -19,15 +19,12 @@
 | Column Name | Data Type | Details |
 | :---        | :---     | :--- |
 | id          | integer | not null, primary key |
-| user_id | integer | not null, indexed, foreign key |
 | name | string | not null |
 | symbol | string | not null |
 | change | string | not null |
 | perc_change | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* user_id references Users
-* index on user_id
 
 ### Watchlists
 | Column Name | Data Type | Details |
@@ -54,6 +51,17 @@
 * crypto_id references crypto
 * watchlist_id references watchlist
 * [:watchlist_id, :crypto_id], unique: true
+
+### CryptoUser (Joins Table)
+| Column Name | Data Type | Details |
+| :---        | :---     | :--- |
+| id          | integer | not null, primary key |
+| crypto_id | integer | not null, indexed, foreign key, unique |
+| user_id | integer | not null, indexed, foreign key, unique |
+* need this join table to make sure there is only a unique crypto for a unique user
+* crypto_id references crypto
+* user_id references user
+* [:user_id, :crypto_id], unique: true
 
 ### History
 | Column Name | Data Type | Details |
